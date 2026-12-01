@@ -41,10 +41,10 @@ I enjoy building software from scratch, learning how systems work internally, an
 
 | Category | Technologies |
 |----------|--------------|
-| **Languages** | `C#` |
-| **Frameworks** | `.NET`, `WinForms` |
+| **Languages** | `C#`, `SQL` |
+| **Frameworks** | `WinForms`, `ASP.NET Core` |
 | **Databases** | `PostgreSQL`, `SQL Server` |
-| **Tools & OS** | `Git`, `Docker`, `Linux (Debian)` |
+| **Tools** | `Git`, `Docker`, `Linux (Debian)` |
 
 ---
 
