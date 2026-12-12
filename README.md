@@ -69,12 +69,12 @@ I enjoy building software from scratch, learning how systems work internally, an
 
 <br/>
 
-<b>📺 Optical Management System</b> (Desktop Application)
+<b>🔤 HanScan</b> (Korean OCR & Translation Desktop Application)
 
-- **Description:** Management system for optical shops, including patients, prescriptions, inventory and billing.
-- **Architecture:** Repository Pattern and layered architecture.
-- **Stack:** `C#`, `.NET`, `WinForms`, `PostgreSQL`.
-- 🔗 **[View Repository](LINK_DE_REPO)**
+- **Description:** Windows desktop application for extracting Korean text from screenshots and images, converting it to Revised Romanization, and translating it into Spanish.
+- **Architecture:** Windows Forms desktop application with local OCR and romanization processing, integrated with Azure Translator for cloud-based translation.
+- **Stack:** `C#`, `.NET 10`, `WinForms`, `Tesseract OCR`, `Romanization.NET`, `Azure Translator`, `Azure Function`.
+- 🔗 **[View Repository](https://github.com/SantinoPassarini/HanScan)**
 
 <br/>
 
