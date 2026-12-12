@@ -76,14 +76,6 @@ I enjoy building software from scratch, learning how systems work internally, an
 - **Stack:** `C#`, `.NET 10`, `WinForms`, `Tesseract OCR`, `Romanization.NET`, `Azure Translator`, `Azure Function`.
 - 🔗 **[View Repository](https://github.com/SantinoPassarini/HanScan)**
 
-<br/>
-
-<b>🗃️ SQL Practice</b> (Database Exercises)
-
-- **Description:** Repository for database practice, solving queries and exploring relational database concepts.
-- **Stack:** `PostgreSQL`, `SQL Server`.
-- 🔗 **[View Repository](LINK_DE_REPO)**
-
 
 ---
 
