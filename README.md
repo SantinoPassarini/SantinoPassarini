@@ -34,7 +34,6 @@ I enjoy building software from scratch, learning how systems work internally, an
   <img src="https://custom-icon-badges.demolab.com/badge/SQL%20Server-CC2927?style=for-the-badge&logo=mssqlserver-white&logoColor=white" alt="SQL-Server" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=fff" alt="Linux-Debian" />
 </div>
 
 <br/>
@@ -44,7 +43,7 @@ I enjoy building software from scratch, learning how systems work internally, an
 | **Languages** | `C#`, `SQL` |
 | **Frameworks** | `WinForms`, `ASP.NET Core` |
 | **Databases** | `PostgreSQL`, `SQL Server` |
-| **Tools** | `Git`, `Docker`, `Linux (Debian)` |
+| **Tools** | `Git`, `Docker` |
 
 ---
 
